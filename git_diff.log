@@ -1,0 +1,193 @@
+diff --git a/inventory.yml b/inventory.yml
+index b8aa9ce..ae83d5c 100644
+--- a/inventory.yml
++++ b/inventory.yml
+@@ -1,89 +1,25 @@
+-# SPDX-License-Identifier: Apache-2.0
+-# Copyright (c) 2021 Intel Corporation
+ 
+ ---
+ all:
+   vars:
+     cluster_name: cluster_test    # NOTE: Use `_` instead of spaces.
+-    flavor: central_orchestrator  # NOTE: Flavors can be found in `flavors` directory.
++    flavor: minimal  # NOTE: Flavors can be found in `flavors` directory.
+     single_node_deployment: true  # Request single node deployment (true/false).
+     limit:                        # Limit ansible deployment to certain inventory group or hosts
+ controller_group:
+   hosts:
+     controller:
+-      ansible_host: 172.16.0.1
+-      ansible_user: openness
++      ansible_host: 192.168.47.128
++      ansible_user: surya
++      ansible_become_method: sudo
++      ansible_become_password: surya
+ edgenode_group:
+   hosts:
+     node01:
+-      ansible_host: 172.16.0.1
+-      ansible_user: openness
+-    node02:
+-      ansible_host: 172.16.0.2
+-      ansible_user: openness
+-    node03:
+-      ansible_host: 172.16.0.3
+-      ansible_user: openness
+-edgenode_vca_group:
+-  hosts:
+-ptp_master:
+-  hosts:
+-ptp_slave_group:
+-  hosts:
+-
+----
+-all:
+-  vars:
+-    cluster_name: central_office  # NOTE: Use `_` instead of spaces.
+-    flavor: minimal               # NOTE: Flavors can be found in `flavors` directory.
+-    single_node_deployment: false # Request single node deployment (true/false).
+-    limit:                        # Limit ansible deployment to certain inventory group or hosts
+-controller_group:
+-  hosts:
+-    co_controller:
+-      ansible_host: 172.16.1.1
+-      ansible_user: openness
+-edgenode_group:
+-  hosts:
+-    co_node1:
+-      ansible_host: 172.16.1.2
+-      ansible_user: openness
+-    co_node2:
+-      ansible_host: 172.16.1.3
+-      ansible_user: openness
+-    co_node3:
+-      ansible_host: 172.16.1.4
+-      ansible_user: openness
+-edgenode_vca_group:
+-  hosts:
+-ptp_master:
+-  hosts:
+-ptp_slave_group:
+-  hosts:
+-
+----
+-all:
+-  vars:
+-    cluster_name: media           # NOTE: Use `_` instead of spaces.
+-    flavor: media-analytics       # NOTE: Flavors can be found in `flavors` directory.
+-    single_node_deployment: true  # Request single node deployment (true/false).
+-    limit:                        # Limit ansible deployment to certain inventory group or hosts
+-controller_group:
+-  hosts:
+-    media_controller:
+-      ansible_host: 172.16.3.1
+-      ansible_user: openness
+-edgenode_group:
+-  hosts:
+-    media_node01:
+-      ansible_host: 172.16.3.2
+-      ansible_user: openness
+-    media_node02:
+-      ansible_host: 172.16.3.3
+-      ansible_user: openness
+-    media_node03:
+-      ansible_host: 172.16.3.4
+-      ansible_user: openness
++      ansible_host: 192.168.47.128
++      ansible_user: surya
++      ansible_become_method: sudo
++      ansible_become_password: surya
+ edgenode_vca_group:
+   hosts:
+ ptp_master:
+diff --git a/inventory/default/group_vars/all/10-default.yml b/inventory/default/group_vars/all/10-default.yml
+index 85107f3..8509042 100644
+--- a/inventory/default/group_vars/all/10-default.yml
++++ b/inventory/default/group_vars/all/10-default.yml
+@@ -41,7 +41,7 @@ os_remove_yum_plugins: true
+ 
+ ### OpenNESS Git Repository
+ # Following variable specify branch/SHA/tag to be checked out for the source repository
+-git_repo_branch: smart-edge-open-21.09
++git_repo_branch: master
+ 
+ # If True, the repository will be deleted and cloned again
+ # If False, repository will be left as it is and any changes won't be overwritten.
+diff --git a/roles/infrastructure/os_setup/tasks/install_base_os_packages.yml b/roles/infrastructure/os_setup/tasks/install_base_os_packages.yml
+index b92bc03..50df2f2 100644
+--- a/roles/infrastructure/os_setup/tasks/install_base_os_packages.yml
++++ b/roles/infrastructure/os_setup/tasks/install_base_os_packages.yml
+@@ -2,12 +2,13 @@
+ # Copyright (c) 2019-2020 Intel Corporation
+ 
+ ---
+-- debug:
+-    msg: "Installing the following packages: {{ os_yum_base_packages }}"
++- name: Print the packages needed
++  debug:
++   msg: "Installing the following packages: {{ os_yum_base_packages }}"
+ 
+-- name: install IUS repository
++- name: Install EPEL repository
+   yum:
+-    name: https://repo.ius.io/ius-release-el7.rpm
++    name: epel-release
+     state: present
+   become: yes
+   when: not offline_enable
+@@ -28,9 +29,9 @@
+   yum:
+     name: "{{ os_yum_base_packages }}"
+     state: present
+-    enablerepo: "{{ omit if offline_enable else 'ius-archive' }}"
+     skip_broken: yes
+   become: yes
++  when: not offline_enable
+ 
+ - name: upgrade python2-pip version
+   command: "python2 -m pip install {{ local_pip }} --upgrade pip=={{ _pip_version }}"
+diff --git a/roles/kubernetes/cni/kubeovn/controlplane/templates/crd_local.yml.j2 b/roles/kubernetes/cni/kubeovn/controlplane/templates/crd_local.yml.j2
+index e3de96c..5f16e21 100644
+--- a/roles/kubernetes/cni/kubeovn/controlplane/templates/crd_local.yml.j2
++++ b/roles/kubernetes/cni/kubeovn/controlplane/templates/crd_local.yml.j2
+@@ -10,8 +10,8 @@ metadata:
+ spec:
+   protocol: IPv4
+   default: false
+-  cidrBlock: "192.168.{{ loop.index0 + 1 }}.0/24"
+-  gateway: "192.168.{{ loop.index0 + 1 }}.1"
++  cidrBlock: "192.167.{{ loop.index0 + 1 }}.0/24"
++  gateway: "192.167.{{ loop.index0 + 1 }}.1"
+   excludeIps:
+   - "192.168.{{ loop.index0 + 1 }}.1"
+ {% endfor %}
+diff --git a/roles/kubernetes/common/defaults/main.yml b/roles/kubernetes/common/defaults/main.yml
+index 2529b11..3955318 100644
+--- a/roles/kubernetes/common/defaults/main.yml
++++ b/roles/kubernetes/common/defaults/main.yml
+@@ -6,9 +6,7 @@ _kubernetes_version: "1.20.0"
+ 
+ _kubernetes_packages: "kubelet-{{ _kubernetes_version }},kubeadm-{{ _kubernetes_version }},kubectl-{{ _kubernetes_version }}"
+ 
+-_kubernetes_repository_url: "https://packages.cloud.google.com/yum/repos/kubernetes-el7-x86_64"
+-_kubernetes_repository_key:
+-  - https://packages.cloud.google.com/yum/doc/yum-key.gpg
+-  - https://packages.cloud.google.com/yum/doc/rpm-package-key.gpg
++_kubernetes_repository_url: "https://mirrors.aliyun.com/kubernetes/yum/repos/kubernetes-el7-x86_64/"
++_kubernetes_repository_key: []
+ 
+ _kubernetes_packages_to_remove: "kubelet,kubeadm,kubectl"
+diff --git a/scripts/ansible-precheck.sh b/scripts/ansible-precheck.sh
+index d95d41a..15951d0 100755
+--- a/scripts/ansible-precheck.sh
++++ b/scripts/ansible-precheck.sh
+@@ -66,7 +66,7 @@ fi
+ ensure_installed $PYTHON3_PKG $PYTHON3_VERSION
+ 
+ # ansible
+-ensure_installed $ANSIBLE_PKG $ANSIBLE_VERSION
++#ensure_installed $ANSIBLE_PKG $ANSIBLE_VERSION
+ 
+ # netaddr
+ ensure_installed $PYTHON_NETADDR_PKG $PYTHON_NETADDR_VERSION

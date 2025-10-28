@@ -2,12 +2,13 @@
 # Copyright (c) 2019-2020 Intel Corporation
 
 ---
-- debug:
-    msg: "Installing the following packages: {{ os_yum_base_packages }}"
+- name: Print the packages needed
+  debug:
+   msg: "Installing the following packages: {{ os_yum_base_packages }}"
 
-- name: install IUS repository
+- name: Install EPEL repository
   yum:
-    name: https://repo.ius.io/ius-release-el7.rpm
+    name: epel-release
     state: present
   become: yes
   when: not offline_enable
@@ -28,9 +29,9 @@
   yum:
     name: "{{ os_yum_base_packages }}"
     state: present
-    enablerepo: "{{ omit if offline_enable else 'ius-archive' }}"
     skip_broken: yes
   become: yes
+  when: not offline_enable
 
 - name: upgrade python2-pip version
   command: "python2 -m pip install {{ local_pip }} --upgrade pip=={{ _pip_version }}"

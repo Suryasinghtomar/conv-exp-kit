@@ -66,7 +66,7 @@ fi
 ensure_installed $PYTHON3_PKG $PYTHON3_VERSION
 
 # ansible
-ensure_installed $ANSIBLE_PKG $ANSIBLE_VERSION
+#ensure_installed $ANSIBLE_PKG $ANSIBLE_VERSION
 
 # netaddr
 ensure_installed $PYTHON_NETADDR_PKG $PYTHON_NETADDR_VERSION

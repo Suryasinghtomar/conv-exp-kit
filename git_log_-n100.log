@@ -1,0 +1,1030 @@
+commit e18224368da2d0fe918695995c196733dba49ac1
+Author: Robert Dower <robert.dower@intel.com>
+Date:   Tue Jan 24 03:11:20 2023 -0800
+
+    archive repository
+
+commit ad7b9ba6feadad7baa576b3b5ae5d93e43af0152
+Merge: 1878cfc c3557af
+Author: cjnolan <christopher.nolan@intel.com>
+Date:   Thu Sep 30 17:49:37 2021 +0100
+
+    Merge pull request #129 from smart-edge-open/smart-edge-open-release-2109
+    
+    Smart Edge Open 21.09 release
+
+commit c3557af11cab050e3af3a3aac5deaae2a947a047
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Thu Sep 30 16:59:53 2021 +0100
+
+    Smart Edge Open 21.09 release
+
+commit 1878cfcca364f6c0fd62a1c9825187057fd090f6
+Merge: 30ff361 c665467
+Author: cjnolan <christopher.nolan@intel.com>
+Date:   Tue Jun 29 12:02:38 2021 +0100
+
+    Merge pull request #123 from open-ness/openness_release_210305
+    
+    Openness release 210305
+
+commit c665467aba6e3c8188d6242cb1738e57791d22d6
+Merge: 6ffe00b 30ff361
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Tue Jun 29 11:55:26 2021 +0100
+
+    Merge remote-tracking branch 'converged-edge-experience-kits/master' into openness_release_210305
+
+commit 6ffe00b11fcff78dface1f77b70365f550f31c2d
+Author: stephenjameson <stephen.jameson@intel.com>
+Date:   Thu Jun 24 14:44:31 2021 +0100
+
+    [BACKPORT] Fix git token conditional check in Azure deployment (#1035) {b28a2fe9}
+    
+    * Fix if statement
+    
+    * Remove trailing whitespace
+
+commit 30ff36184e66c1a6373ae4d1ef911d90c0835fce
+Merge: 14c2ab5 b3d001c
+Author: cjnolan <47635874+cjnolan@users.noreply.github.com>
+Date:   Mon May 10 11:35:06 2021 +0100
+
+    Merge pull request #115 from open-ness/openness_release_210304
+    
+    Openness release 210304
+
+commit b3d001cee0f8eccd633d4953126fbb2ea08194b4
+Merge: 5920116 14c2ab5
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Mon May 10 11:32:18 2021 +0100
+
+    Merge remote-tracking branch 'openness_ceek/master' into openness_release_210304
+
+commit 59201164fd4e6e8363ba571ec4c87e97fdec737a
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Mon May 10 11:03:39 2021 +0100
+
+    Fix version tag
+
+commit 14c2ab5289d7db405c28c04c38d7f4293baaf88d
+Merge: cbab071 ddd3b64
+Author: cjnolan <47635874+cjnolan@users.noreply.github.com>
+Date:   Wed Apr 28 15:05:50 2021 +0100
+
+    Merge pull request #113 from open-ness/openness_release_210303
+    
+    Openness release 210303
+
+commit ddd3b645c636642ac916c063e829d126c826a583
+Merge: 8c108ae cbab071
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Wed Apr 28 14:57:47 2021 +0100
+
+    Merge remote-tracking branch 'openness_ceek/master' into openness_release_210303
+    
+    Conflicts:
+            inventory/default/group_vars/all/10-default.yml
+            inventory/default/group_vars/edgenode_vca_group/10-default.yml
+
+commit 8c108ae9eeeb843881c393451d937770f7a56fec
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Wed Apr 28 14:36:06 2021 +0100
+
+    Update paths
+
+commit bd1a7463a1f2010b12c3e59ee87882bfed11951f
+Author: stephenjameson <48021843+stephenjameson@users.noreply.github.com>
+Date:   Wed Apr 28 10:15:16 2021 +0100
+
+    [BACKPORT] [OP-7646] Update Azure deployment to use kube-ovn (#1022) {2de1c5fe}
+    
+    * Change the default CNI to kube-ovn
+    
+    * Fix value type
+
+commit cbab07163d59383496a92945913b3e70cae21c3b
+Merge: 2b42fda 2046aaa
+Author: cjnolan <47635874+cjnolan@users.noreply.github.com>
+Date:   Tue Apr 27 16:56:01 2021 +0100
+
+    Merge pull request #112 from open-ness/openness_release_210302
+    
+    Openness release 210302
+
+commit 2046aaaa680aa134a0c07dee4cd5b248bc736cfb
+Merge: fbc092a 2b42fda
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Tue Apr 27 16:27:32 2021 +0100
+
+    Merge remote-tracking branch 'openness_ceek/master' into openness_release_210302
+    
+    Conflicts:
+            inventory/default/group_vars/all/10-default.yml
+            inventory/default/group_vars/edgenode_vca_group/10-default.yml
+
+commit fbc092a849fab833b93111c081b665fb81fbb560
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Tue Apr 27 15:23:43 2021 +0100
+
+    Update paths
+
+commit 77d337cefeb07d477febb4871674abee567b9e2d
+Author: Zachary Zhou <zachary.zhou@intel.com>
+Date:   Thu Apr 22 15:08:20 2021 +0800
+
+    [BACKPORT] OP-7381 VCA: upgrade VCA pkg from R5 to R5.1 (#1016) {0e0fa7c9}
+    
+    Fix for the environment without no HTTP_PROXY setting
+
+commit 602cf1de7c88e05cbd31622f2d2cc6af22637c53
+Author: sheminx <53456190+sheminx@users.noreply.github.com>
+Date:   Thu Apr 22 15:26:54 2021 +0800
+
+    [BACKPORT] OP-6770 [VCA] Bring up vca card after node reboot (#1015) {1d6aa5b0}
+    
+    * bring up vca card after node reboot
+    
+    * Update boot_vca.sh
+    
+    Co-authored-by: Zachary Zhou <zachary.zhou@intel.com>
+
+commit 10f9e7ec15f0d90b0a034a1647587e8927020cec
+Author: token <68195420+jiangzhg@users.noreply.github.com>
+Date:   Thu Apr 22 15:14:54 2021 +0800
+
+    [BACKPORT] [OP_7745] no check for epel-release under offline (#1014) {4eca104e}
+    
+    Co-authored-by: Zachary Zhou <zachary.zhou@intel.com>
+
+commit f23ad46452f540ce7da0587326163e7577ca7960
+Author: Cezary Marczak <57795129+cezaryxmarczak@users.noreply.github.com>
+Date:   Mon Apr 19 14:31:59 2021 +0200
+
+    [BACKPORT] OP-7717 Fix pip installation (#1013) {ca2f5b7c}
+    
+    easy_install can spuriously fail to install the pip.
+    Use 'https://bootstrap.pypa.io/pip/2.7/get-pip.py' script instead.
+
+commit 49693eef1791fc210ba025c1bc3470b5e8b029c5
+Author: Cezary Marczak <57795129+cezaryxmarczak@users.noreply.github.com>
+Date:   Thu Apr 15 17:27:40 2021 +0200
+
+    [BACKPORT] OP-6584 Use cgroupfs in flexran flavor (#1010) {11bc57fb}
+    
+    Due to an issue of FlexRAN pod misbehaving when using systemd cgroup driver
+    it was switched to cgroupfs.
+    
+    The investigation will be continued in scope of OP-7666.
+
+commit 5658acb9f030264c1750ecfe7613537c2d5ca021
+Author: lukaszXlesiecki <67093702+lukaszXlesiecki@users.noreply.github.com>
+Date:   Fri Apr 9 09:57:08 2021 +0200
+
+    [BACKPORT] OP-7586 QAT DP hotfix (#1003) {a3fe1389}
+    
+    * Change QAT DP VF driver to vfio-pci
+    
+    * Change the driver QAT VFs are bound to vfio-pci
+
+commit fd784ff7390dc383bd4e2b31925aab822b9360d4
+Author: stephenjameson <48021843+stephenjameson@users.noreply.github.com>
+Date:   Fri Apr 9 09:39:13 2021 +0100
+
+    [BACKPORT] [OP-7645] Update oek_setup.py reference to ceek_setyp.py (#1002) {c6137850}
+
+commit 00dd7a83e51ca700714f2aabd62f1c03736d43a1
+Author: i-kwilk <50014376+i-kwilk@users.noreply.github.com>
+Date:   Tue Apr 13 11:08:53 2021 +0200
+
+    [BACKPORT] OP-7589 dpdk compilation issue (#1007) {b44cc9cd}
+    
+    Dpdk v19.11.1 wasn't able to compile if Calico ebpf and sriov is enabled. In that configuration dpdk is compiled.
+    To fix compilation issue we:
+    
+    decreased Kernel version from mainline to LT, so we have 5.4.111 now.
+    Changed linux kernel source header to fit our current compiler version 4.8.5
+
+commit 2b42fda338016fc0063500613f8cd2285d68c3a9
+Merge: fbf1957 dd0ce16
+Author: Amr Mokhtar <26348189+amr-mokhtar@users.noreply.github.com>
+Date:   Fri Apr 2 11:36:19 2021 +0100
+
+    Merge pull request #108 from open-ness/disable-repo-gpgcheck
+    
+    Disable repo_gpgcheck
+
+commit dd0ce16c277d187aa1c503bfff808189ffec23a1
+Author: Amr Mokhtar <amr.mokhtar@intel.com>
+Date:   Fri Apr 2 11:34:04 2021 +0100
+
+    Disable repo_gpgcheck
+    
+    Fix to the known issue when deploying Kubernetes
+    https://github.com/open-ness/converged-edge-experience-kits/issues/107
+
+commit f9f9a310c220f110291e689e30dc13876963a913
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Thu Apr 1 16:25:58 2021 +0200
+
+    OP-7566: Disable repo_gpgcheck (#1001)
+
+commit fbf19574a33e5ab6702f899066089564f3769a91
+Merge: b3ad503 2db57fa
+Author: cjnolan <47635874+cjnolan@users.noreply.github.com>
+Date:   Wed Mar 31 19:30:08 2021 +0100
+
+    Merge pull request #103 from open-ness/openness_release_2103
+    
+    Openness release 2103
+
+commit 2db57fac6cd072191cd5c2a22fcce3a3b0afd117
+Merge: cea0413 b3ad503
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Wed Mar 31 18:19:57 2021 +0100
+
+    Merge remote-tracking branch 'openness_ceek/master' into openness_release_2103
+    
+    Conflicts:
+            README.md
+            cloud/porter.yaml
+            inventory/default/group_vars/all/10-default.yml
+            inventory/default/group_vars/controller_group/10-default.yml
+            inventory/default/group_vars/edgenode_group/10-default.yml
+            inventory/default/group_vars/edgenode_vca_group/10-default.yml
+            offline_package_creator/README.md
+            offline_package_creator/package_definition_list/pdl_flexran.yml
+            offline_package_creator/scripts/common.sh
+            offline_package_creator/scripts/initrc
+            offline_package_creator/scripts/run.sh.bak
+            roles/emco/controlplane/defaults/main.yml
+            roles/emco/controlplane/tasks/main.yml
+            roles/telemetry/tas/tasks/main.yml
+
+commit cea0413c03224d993aee389ab368760f5c5e1903
+Author: Christopher Nolan <christopher.nolan@intel.com>
+Date:   Wed Mar 31 17:33:52 2021 +0100
+
+    Update paths
+
+commit 0400640739cd194a69f397c83b42d5dc848dc643
+Author: Amr Mokhtar <26348189+amr-mokhtar@users.noreply.github.com>
+Date:   Wed Mar 31 16:08:20 2021 +0100
+
+    Update vas-gateway version to fix audio_detection error (#995)
+    
+    * Update vas-gateway version to fix audio_detection error
+    
+    * Update vas-gateway to v0.4.1-beta
+    
+    * Add tag to the VAS docker images
+    
+    * Update main.yml
+    
+    * Update main.yml
+    
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+    Co-authored-by: cjnolan <47635874+cjnolan@users.noreply.github.com>
+
+commit 7945f159d877e0b16b4c9b2d6ecb33532925544d
+Author: lukaszXlesiecki <67093702+lukaszXlesiecki@users.noreply.github.com>
+Date:   Wed Mar 31 15:35:12 2021 +0200
+
+    QAT Device Plugin Cleanup (#996)
+    
+    * Add QAT DP cleanup to playbook
+    
+    * Add QAT DP controller cleanup
+    
+    * Add QAT DP node cleanup
+    
+    * Fix Jenkins findings
+    
+    * Handle CR
+    
+    Co-authored-by: Rafal Mical <67093669+mrafalx@users.noreply.github.com>
+
+commit 863b32abc1f3ba256849511bd5f039828cc6208a
+Author: stephenjameson <48021843+stephenjameson@users.noreply.github.com>
+Date:   Wed Mar 31 14:09:31 2021 +0100
+
+    [OP-7498] Refactor Azure deployment, update OEK to CEEK (#999)
+    
+    * Replace support scripts with curl commands
+    
+    * Update vm image, rename OEK to CEEK
+    
+    * Add chmod for scripts
+    
+    * Add git token
+    
+    * Fix format issue
+    
+    * Fix inventory path
+    
+    * Change inventory format to yml, use deploy.py for deployment
+    
+    * Update inventory.ini references
+    
+    * Update inventory path
+    
+    * Fix import statement
+    
+    * Add missing declaration
+    
+    * Add missing brackets
+    
+    * Run precheck before deployment
+    
+    * Remove unnecessary fields from inventory
+    
+    * Add manual package installation
+    
+    * Fix manual package installation
+    
+    * Remove argument
+    
+    * Update pyyaml version
+    
+    * Update script
+    
+    * Add empty values
+    
+    * Change dir before deployment
+    
+    * Export token
+    
+    * Fix bash error
+    
+    * Fix single node settings
+    
+    * Fix single node
+    
+    * Add token to group_vars
+    
+    * Fix single node inventory
+    
+    * Update awk command
+    
+    * Update scp
+    
+    * Update scp
+    
+    * Remove newline char
+    
+    * Change default repo, remove token
+    
+    * Change to default scripts
+    
+    * Update inventory.ini to inventory.yml
+    
+    * Fix pylint issues
+
+commit 15ff9aefc3c18d2269e45284652cb76a196d0015
+Author: lukaszXlesiecki <67093702+lukaszXlesiecki@users.noreply.github.com>
+Date:   Wed Mar 31 10:42:38 2021 +0200
+
+    QAT DP non-root user hotfix (#997)
+    
+    * QAT DP non-sudo user fix1
+    
+    * QAT DP non-root user fix2
+    
+    * QAT DP non-root user fix3
+    
+    Co-authored-by: Amr Mokhtar <26348189+amr-mokhtar@users.noreply.github.com>
+
+commit 457ca0aa0acc9c9e7de6c38b8f35768ba7b73c79
+Author: hui2980 <68312113+hui2980@users.noreply.github.com>
+Date:   Wed Mar 31 12:00:39 2021 +0800
+
+    fix path error in emco role (#998)
+    
+    * fix path error in emco role
+    
+    * fix path error in emco role
+
+commit 343c7d0d8cbb7f6661e902e00f9d43b25662571a
+Author: lukaszXlesiecki <67093702+lukaszXlesiecki@users.noreply.github.com>
+Date:   Tue Mar 30 21:51:33 2021 +0200
+
+    Add QAT DP to kubernetes playbook (#977)
+    
+    * Add QAT DP to kubernetes playbook
+    
+    * Add QAT DP switch to group_vars/all
+    
+    Co-authored-by: archie951 <68377677+archie951@users.noreply.github.com>
+    Co-authored-by: Amr Mokhtar <26348189+amr-mokhtar@users.noreply.github.com>
+
+commit 3e0382c17ed175b140a81340c5a199adc4560232
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Tue Mar 30 15:02:13 2021 +0200
+
+    OP-7566: Fix modules in ansible and modify repo (#994)
+
+commit 8719ce51341a5baa3bf7e66dfd655fd24731e995
+Author: Patryk Strusiewicz-Surmacki <53896266+ipatrykx@users.noreply.github.com>
+Date:   Tue Mar 30 13:10:23 2021 +0200
+
+    Deploy otel-collector on control-plane node (#984)
+    
+    Co-authored-by: damiankopyto <48013534+damiankopyto@users.noreply.github.com>
+
+commit c4b2caafe7e825637ee029da9765070433b481c1
+Author: damiankopyto <48013534+damiankopyto@users.noreply.github.com>
+Date:   Tue Mar 30 10:09:25 2021 +0100
+
+    OP-7543 OTEL image issue (#987)
+    
+    * Sticking to one image tag, to avoid issues like wrong healthcheck configuration bug in otel
+
+commit 0a45197322677416cb1174653536c3a27cc1d809
+Author: michalxkochel <78530163+michalxkochel@users.noreply.github.com>
+Date:   Tue Mar 30 10:39:20 2021 +0200
+
+    OP-7416 Insufficient permissions for logcollector (#992)
+    
+    Added privilege escalation for some entries in logcollector
+
+commit 8f58b9efb2d465b216f1b3b01d028dabdfcce770
+Author: michalxkochel <78530163+michalxkochel@users.noreply.github.com>
+Date:   Tue Mar 30 10:26:18 2021 +0200
+
+    OP-7458 [21.03-rc1] cleanup failure with cdn-caching flavor (#993)
+    
+    Added privilege escalation on pv cleanup
+
+commit ffb944be25cd4407ac643c7be875aaeace0b2c7e
+Author: Sebastian Wieczorek <74538532+sebix112@users.noreply.github.com>
+Date:   Mon Mar 29 17:14:41 2021 +0200
+
+    Correct/limited access rights to .kube/config (#988)
+    
+    Non-root user .kube/config access right limited.
+    
+    Co-authored-by: tomaszwesolowski <50956170+tomaszwesolowski@users.noreply.github.com>
+    Co-authored-by: Sebastian Wieczorek <sebix112@users.noreply.github.com>
+
+commit d6c3dc73f77613a6d3bcaaaa563c118a793c06e6
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Mon Mar 29 16:38:39 2021 +0200
+
+    OP-7571 Fix Prometheus sidecar definition (#991)
+
+commit 026c986b03c23d51806892509d7dbcbfa5f8895d
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Mon Mar 29 16:22:54 2021 +0200
+
+    OP-7560 Update Single Node precheck errors (#990)
+
+commit 19316e0865d1f365c17137f853f5e9a84d85c96f
+Author: Szymon Konefal <szymon.konefal@gmail.com>
+Date:   Mon Mar 29 16:01:47 2021 +0200
+
+    Add profile_tasks to ansible callback_whitelist. (#989)
+    
+    Fix typo in deploy.py
+
+commit 2060b5eef1513e018614b56b76ffec49c5a27745
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Mon Mar 29 13:24:54 2021 +0200
+
+    Log collector - get container logs (#969)
+
+commit 986c1f53b2efe327e9bac99c241c2633ec990bdd
+Author: Amr Mokhtar <26348189+amr-mokhtar@users.noreply.github.com>
+Date:   Mon Mar 29 12:06:04 2021 +0100
+
+    Update to CEEK (#982)
+    
+    * Update to CEEK
+    
+    * Update auto_val_cleanup.sh
+    
+    * Update OEK to CEEK
+
+commit d69e4b8bf96747d37f7d66b64d78d107cf220cc3
+Author: i-kwilk <50014376+i-kwilk@users.noreply.github.com>
+Date:   Mon Mar 29 11:43:21 2021 +0200
+
+    OP-7497 Calico eBPF costom kernel issue (#978)
+
+commit 427d7e8313ea37865e4ed2d6846fbcf4bc8b189b
+Author: Sebastian Wieczorek <74538532+sebix112@users.noreply.github.com>
+Date:   Mon Mar 29 11:22:54 2021 +0200
+
+    Increase event time to live time for API server to two days (#975)
+    
+    Increase event time to live time for API server to two days
+
+commit a94970873cf056998a5ca88689d728fd955b4417
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Mon Mar 29 10:27:34 2021 +0200
+
+    OP-7534: Chande kubernetes-dashboard port (#972)
+
+commit 4e3a71fd4fc917a3b3d6144493876c2fe983e28f
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Mon Mar 29 09:56:29 2021 +0200
+
+    Split reboot in clean up (#973)
+
+commit a89a978daa66b677424924942c61f25d110ba19c
+Author: Patryk Strusiewicz-Surmacki <53896266+ipatrykx@users.noreply.github.com>
+Date:   Mon Mar 29 09:32:13 2021 +0200
+
+    [OP-7540] When conditional statement wrong syntax fixed (#983)
+    
+    Co-authored-by: Szymon Konefal <szymon.konefal@gmail.com>
+
+commit ba785c6ab8f5091a252ab00a8228c2287e99f865
+Author: token <68195420+jiangzhg@users.noreply.github.com>
+Date:   Mon Mar 29 09:24:45 2021 +0800
+
+    OP_7539 (#981)
+    
+    remove openvino permission deny
+    
+    Co-authored-by: tongtongxiaopeng1979 <46148613+tongtongxiaopeng1979@users.noreply.github.com>
+    Co-authored-by: ZhongbaoShi <44595178+ZhongbaoShi@users.noreply.github.com>
+
+commit 08f571b3a09c3e042a51e5c012a20cd99bc3cfd2
+Author: stephenjameson <48021843+stephenjameson@users.noreply.github.com>
+Date:   Sun Mar 28 10:40:01 2021 +0100
+
+    Remove delegate (#976)
+
+commit 7c6041a95f53bb0ef6f9f75e0a663c1e8e7b17d3
+Author: hui2980 <68312113+hui2980@users.noreply.github.com>
+Date:   Sat Mar 27 22:22:05 2021 +0800
+
+    refactor emco role for re-clean and re-depoly (#980)
+    
+    * refactor emco role for re-clean and re-depoly
+    
+    * fix path error in emco role
+    
+    * add single node model for central_orchestrator flavor
+    
+    * fix path error in emco role
+    
+    * Revert "fix path error in emco role"
+    
+    This reverts commit f9400884b32505cbf9d2eda53c2e7433ce3fbdcf.
+    
+    * fix typo in clean task of emco role
+    
+    * change emco role index in cleanup task
+    
+    * fix ansible indent error
+    
+    * use ansible command module instead of shell module in cleanup of emco role
+
+commit bc1a9236ff6704255fd49549e6b61ab7ab82ad8d
+Author: damiankopyto <48013534+damiankopyto@users.noreply.github.com>
+Date:   Fri Mar 26 16:19:23 2021 +0000
+
+    Setting the ownership of vran_images directory to current user (#979)
+    
+    * Setting the ownership of vran_images directory to current user
+
+commit 5f6338d101671733ba932332a5fbe9dd535552ed
+Author: michalxkochel <78530163+michalxkochel@users.noreply.github.com>
+Date:   Fri Mar 26 16:05:35 2021 +0100
+
+    OP-7421 Prepare automation script that installs deploy.py pre requisites (#964)
+
+commit 23955d7fff34a81a0b1c440ba9ab9aa1a65f893b
+Author: tomaszwesolowski <50956170+tomaszwesolowski@users.noreply.github.com>
+Date:   Fri Mar 26 14:33:31 2021 +0100
+
+    Revert "change permission values (#970)" (#974)
+    
+    This reverts commit 58420fbdd7e9e57336cfeab644a3c167a0fa0ce3.
+
+commit 0cfbfdd2bdb50e9197d89a1d2f325dc960dd5bd3
+Author: micprz91 <78149814+micprz91@users.noreply.github.com>
+Date:   Fri Mar 26 12:38:29 2021 +0100
+
+    [OP-5279] Fix too high CPU usage by cadvisor (#971)
+    
+    Co-authored-by: Michal Przeplata <micprz91@users.noreply.github.com>
+
+commit 58420fbdd7e9e57336cfeab644a3c167a0fa0ce3
+Author: tomaszwesolowski <50956170+tomaszwesolowski@users.noreply.github.com>
+Date:   Fri Mar 26 10:54:43 2021 +0100
+
+    change permission values (#970)
+
+commit 40c55da277025746c06a64512375d54ebab987ed
+Author: i-kwilk <50014376+i-kwilk@users.noreply.github.com>
+Date:   Fri Mar 26 09:14:47 2021 +0100
+
+    OP-7497 Calico eBPF infrastructure custom_kernel upgrade (#968)
+
+commit 0caa305a40dab146e1e7518fe981d63d6c6b824e
+Author: sheminx <53456190+sheminx@users.noreply.github.com>
+Date:   Fri Mar 26 10:00:41 2021 +0800
+
+    fix nru cleanup errors. OP-7510 (#966)
+    
+    * fix nru cleanup errors
+    
+    * Update cleanup.yml
+    
+    * fix lint errors
+    
+    Co-authored-by: tongtongxiaopeng1979 <46148613+tongtongxiaopeng1979@users.noreply.github.com>
+
+commit d7bf4168ae37811008a07e0073ebe852db6c504f
+Author: Cezary Marczak <57795129+cezaryxmarczak@users.noreply.github.com>
+Date:   Thu Mar 25 18:45:41 2021 +0100
+
+    OP-7467 Wait for EAA to recreate during bringup (#962)
+
+commit bff7103550ab6d6be86d7bfd7c11c2968276f771
+Author: token <68195420+jiangzhg@users.noreply.github.com>
+Date:   Thu Mar 25 21:37:55 2021 +0800
+
+    [OP-7509] update the path for emco clean up (#967)
+
+commit 4dde8991573db3bb4cd00481a0ee6b999ccf3c95
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Thu Mar 25 12:14:44 2021 +0100
+
+    OP-7395 Cleanup: reboot & docker (#954)
+
+commit ba64bc34cb9a5e5f34fe15d798d2fd9ef0ad5dd1
+Author: Szymon Konefal <szymon.konefal@gmail.com>
+Date:   Thu Mar 25 10:41:28 2021 +0100
+
+    Fix offline package path (#965)
+
+commit f3307039ddc5aee43fd16f53c97e81286805c76c
+Author: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+Date:   Thu Mar 25 08:36:54 2021 +0100
+
+    Path update for oek  to ceek submodule rename (#963)
+
+commit 2c4948533ca87ef05155e05e2b7c180a96cd664a
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Wed Mar 24 13:25:08 2021 +0100
+
+    Fix clean up on flexran (#961)
+
+commit c62a98b67d79adefd40b97e6d5c5f58cb2c228e2
+Author: michalxkochel <78530163+michalxkochel@users.noreply.github.com>
+Date:   Wed Mar 24 12:57:13 2021 +0100
+
+    OP-7450 [CLX] Core uplane Cleanup failed in task : [delete directory for persistent volumes] (#959)
+    
+    * OP-7450 [CLX] Core uplane Cleanup failed in task : [delete directory for persistent volumes]
+    
+    Added privilidge escalation when removing /opt/openness/pv/prometheus/prometheus-volume
+
+commit 2dcf07eeff0f430e9b89ac8ed702669f6fca8b47
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Wed Mar 24 11:22:40 2021 +0100
+
+    Double check if base package is installed (#955)
+    
+    * Doble check if base package is installed
+    
+    * Update disable_fingerprint.yml
+    
+    * Fix
+    
+    * Fix
+    
+    * Fix yum install
+
+commit df16f76b11d8d607827fe40b059dd4f34524471f
+Author: Szymon Konefal <szymon.konefal@gmail.com>
+Date:   Tue Mar 23 19:56:59 2021 +0100
+
+    update path to group vars in offline mode (#958)
+
+commit bbf606dec312a1c2fc784f1750118733ec76dc9f
+Author: Szymon Konefal <szymon.konefal@gmail.com>
+Date:   Tue Mar 23 18:40:58 2021 +0100
+
+    Add python3 minimal version variable (#957)
+
+commit 8fa93de7c983e929a862eba4d7dd87d03901b562
+Author: Szymon Konefal <szymon.konefal@gmail.com>
+Date:   Tue Mar 23 18:00:45 2021 +0100
+
+    deploy.py updates (#950)
+    
+    * Deploy.py after fixes
+    
+    * Remove deployment output handlers
+    
+    * Refactor DeploymentWrapper to class
+    
+    * controller log part from log collector
+    
+    * Single node: Add missing condition to collectd for node (#942)
+    
+    Co-authored-by: Szymon Konefal <szymon.konefal@gmail.com>
+    
+    * Print logs to stdout on a single deployment case
+    
+    * Update ansible and pylint in the pipfile to satisfy Snyk scans (#947)
+    
+    * Update ansible and pylint in the pipfile.
+    
+    * Disable error on older pylint
+    
+    * Remove porter files + update documentation (#949)
+    
+    * Pylint fix
+    
+    * Remove tailer, fix pylint
+    
+    * Position change
+    
+    * Fix error log
+    
+    * Remove comments
+    
+    * OP-7463 disable SR-IOV ethernet interfaces (#952)
+    
+    * Use SafeLoader in pyyaml.
+    Update pipenv
+    
+    * Rename deploy & cleanup scripts for deprecation (#943)
+    
+    * Rename deploy & cleanup scripts for deprecation
+    
+    * delete inventory.ini
+    
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+    
+    * OP-7421 Prepare automation script that installs deploy.py pre requisites
+    
+    Align ansible=precheck.sh to support new deploy.py
+    
+    * Update ansible and pylint in the pipfile to satisfy Snyk scans (#947)
+    
+    * Update ansible and pylint in the pipfile.
+    
+    * Disable error on older pylint
+    
+    * Update ansible precheck
+    
+    * Update log all and example inventory
+    
+    * Fix inventory names
+    
+    * Disable import error for now
+    
+    * Disable no-member issue
+    
+    * Change ansible_user root to openness in example invetnory
+    
+    Co-authored-by: Krzysztof Wilk <krzysztofx.wilk@intel.com>
+    Co-authored-by: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+    Co-authored-by: stephenjameson <48021843+stephenjameson@users.noreply.github.com>
+    Co-authored-by: i-kwilk <50014376+i-kwilk@users.noreply.github.com>
+    Co-authored-by: Amr Mokhtar <26348189+amr-mokhtar@users.noreply.github.com>
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+    Co-authored-by: Michal Kochel <michalx.kochel@intel.com>
+
+commit bd7ccd96bb8eabe008a2e9dd10be42b6047f4524
+Author: stephenjameson <48021843+stephenjameson@users.noreply.github.com>
+Date:   Tue Mar 23 15:38:44 2021 +0000
+
+    [OP-7242] - Fix non-root PTP deployment (#940)
+    
+    * Add sudo permissions for ethtool
+    
+    * Add permissions for accessing /opt as non-root user
+    
+    * Add sudo permissions
+    
+    * Add sudo permissions for clock sync
+    
+    * Add sudo permissions to node tasks
+    
+    * Add sudo permissions for ps check
+    
+    * Add pmc path for sudo
+    
+    * Remove PTP sync check
+
+commit 2d21747a1b783e05b8ce8922e15923c83f0b2e55
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Tue Mar 23 15:11:43 2021 +0100
+
+    OP-7472: create edgednssvr subdir in non-root user (#953)
+    
+    * OP-7472: create edgednssvr subdir in non-root user
+    
+    * Create PV subfolders on non-root
+
+commit e6e77e67e248f2ed1ca0f513db09b10c77b9e0f6
+Author: Amr Mokhtar <26348189+amr-mokhtar@users.noreply.github.com>
+Date:   Tue Mar 23 13:20:46 2021 +0000
+
+    Rename deploy & cleanup scripts for deprecation (#943)
+    
+    * Rename deploy & cleanup scripts for deprecation
+    
+    * delete inventory.ini
+    
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+
+commit e0c6779c79d4d6f755d7337b0b81ba9c11ec916c
+Author: i-kwilk <50014376+i-kwilk@users.noreply.github.com>
+Date:   Tue Mar 23 13:34:47 2021 +0100
+
+    OP-7463 disable SR-IOV ethernet interfaces (#952)
+
+commit c441a9c119204c815df420c15032c7cbaa6a99ad
+Author: stephenjameson <48021843+stephenjameson@users.noreply.github.com>
+Date:   Tue Mar 23 10:27:15 2021 +0000
+
+    Remove porter files + update documentation (#949)
+
+commit 73f1ff644562a7e169b6af681320894082e56350
+Author: Szymon Konefal <szymon.konefal@gmail.com>
+Date:   Tue Mar 23 10:51:49 2021 +0100
+
+    Update ansible and pylint in the pipfile to satisfy Snyk scans (#947)
+    
+    * Update ansible and pylint in the pipfile.
+    
+    * Disable error on older pylint
+
+commit c2e408dba073c8b7f6a0f03d81056b09c392d4df
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Mon Mar 22 13:28:14 2021 +0100
+
+    Single node: Add missing condition to collectd for node (#942)
+    
+    Co-authored-by: Szymon Konefal <szymon.konefal@gmail.com>
+
+commit d35ff97a5e667d79b3ff5bec788b09fae7ec3776
+Author: token <68195420+jiangzhg@users.noreply.github.com>
+Date:   Sun Mar 21 12:19:38 2021 +0800
+
+    [OP-7392] fix no write permissions (#944)
+    
+    * [OP-7392] fix no write permissions
+    
+    * add become
+    
+    Co-authored-by: tongtongxiaopeng1979 <46148613+tongtongxiaopeng1979@users.noreply.github.com>
+
+commit a89c73de4a5772cc01dd3084b850b0056279cf37
+Author: damiankopyto <48013534+damiankopyto@users.noreply.github.com>
+Date:   Fri Mar 19 17:02:40 2021 +0000
+
+    E810 support (#933)
+    
+    * E810 support
+
+commit 8c9dcf279053529b09ba02e6a5ca87eef245487b
+Author: Patryk Strusiewicz-Surmacki <53896266+ipatrykx@users.noreply.github.com>
+Date:   Fri Mar 19 15:31:51 2021 +0100
+
+    [OP-7274] Fix download of Userspace CNI (#946)
+
+commit 2b966a654e0369cc3c9c0c6fdf1328aff3a436cb
+Author: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+Date:   Fri Mar 19 15:10:30 2021 +0100
+
+    Flavor service-mesh removed (#932)
+
+commit c1fe6a0fd052b3631eeec24804a1236b3e064dcf
+Author: michalxkochel <78530163+michalxkochel@users.noreply.github.com>
+Date:   Fri Mar 19 12:19:19 2021 +0100
+
+    OP-7140 [CLX] Core uplane Cleanup failed in task : remove openness namespace (#945)
+    
+    Change order of NFD and Multus cleanup
+
+commit 3ac829a9227b70e639ab93810b91dd3aacd1902c
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Fri Mar 19 10:22:00 2021 +0100
+
+    OP-7271: Fix random chown issue (#939)
+    
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+
+commit b4bb9b4e0a81ad7d315a4d76dc64e5becdc9cd9e
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Fri Mar 19 08:55:02 2021 +0100
+
+    Hotfix for ansible-precheck.sh (#941)
+
+commit c4d4225fdc1f06a88ed4eb76637094469febea58
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Thu Mar 18 10:30:09 2021 +0100
+
+    OP-7294: set up ansible timeout (#936)
+    
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+
+commit 50a009efc78b703e065a4fb1fe2863c4600b9fed
+Author: sheminx <53456190+sheminx@users.noreply.github.com>
+Date:   Thu Mar 18 15:43:25 2021 +0800
+
+    fix OP-7254 (#938)
+
+commit ddade9788ab9f86857c18fd2dcb5481d8d91f995
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Wed Mar 17 10:11:11 2021 +0100
+
+    OP-7271: Fix collectd subfolders (#931)
+    
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+
+commit 86baffd2e8bd52e0268b70b424a1acf36549231b
+Author: token <68195420+jiangzhg@users.noreply.github.com>
+Date:   Wed Mar 17 16:44:43 2021 +0800
+
+    OP-7265 for offline flexran deployment (#929)
+    
+    * OP-7265 for offline flexran deployment
+    
+    * download dependency charts
+    
+    * add one comment
+
+commit b0ea4aa2c8fdc49f75dc85ad4d04c64ba9acc7c1
+Author: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+Date:   Tue Mar 16 15:07:44 2021 +0100
+
+    OP-7004 istio retries added (#899)
+
+commit 7ab81f97991ff6a19f39b83306a358151f4c97e2
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Tue Mar 16 13:11:52 2021 +0100
+
+    OP-7294: Disable fingerprint to avoid ssh timeout issues (#930)
+    
+    * Disable fingerprint to avoid ssh timeout issues
+    
+    * Fix
+
+commit b71f84486a29d8ebb719cb91563f797ab198b0bd
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Mon Mar 15 14:58:10 2021 +0100
+
+    Golang & telemetry upgrade (#927)
+    
+    Co-authored-by: Tomasz Wesolowski <tomaszx.wesolowski@intel.com>
+    Co-authored-by: Jakub Rymsza <jakubx.rymsza@intel.com>
+
+commit e3236dda0e21397e5e747081cdb65844d88490ce
+Author: Patryk Matuszak <47594217+patrykxmatuszak@users.noreply.github.com>
+Date:   Mon Mar 15 10:01:37 2021 +0100
+
+    Change grub params assertion to info print (#922)
+
+commit 0fdf6f2456c123a70e04787f6c261b2b995a1de5
+Author: MariuszSzczepanik <67258433+MariuszSzczepanik@users.noreply.github.com>
+Date:   Mon Mar 15 08:12:19 2021 +0100
+
+    OP-7187: Fix typo (#928)
+
+commit 8a67a98ee2615363bb40f99d4882b83ee4e680e1
+Author: sheminx <53456190+sheminx@users.noreply.github.com>
+Date:   Mon Mar 15 11:30:47 2021 +0800
+
+    change commit id to a tag name
+
+commit e8d01c9de38f21b3dd86ee1429a80326512b5be6
+Author: Rafal Mical <67093669+mrafalx@users.noreply.github.com>
+Date:   Fri Mar 12 16:38:47 2021 +0100
+
+    Real-time output handling from ansible-playbook using Python script (#870)
+    
+    * Initial commit for real-time output handling
+    
+    * Created simple class for output handling. Added session app checking.
+    
+    * Minor fix
+    
+    Co-authored-by: Szymon Konefal <szymon.konefal@gmail.com>
+
+commit 9a033de2626ce31c61c72bcbc62f2c84e2df29ce
+Author: damiankopyto <48013534+damiankopyto@users.noreply.github.com>
+Date:   Fri Mar 12 13:12:01 2021 +0000
+
+    Feature/AE CERA IDO move (WIP) (#906)
+    
+    * Moving AE CERA and Offline to IDO
+    Co-authored-by: Jiang <zhenggang1x.jiang@intel.com>
+    Co-authored-by: token <68195420+jiangzhg@users.noreply.github.com>
+    Co-authored-by: Cezary Marczak <cezaryx.marczak@intel.com>
+    Co-authored-by: Karina Murawko-Wisniewska <48431435+i-karina@users.noreply.github.com>
+
+commit db2be60a1faed8e38f17d9aac8c0f69701a96b12
+Author: Cezary Marczak <57795129+cezaryxmarczak@users.noreply.github.com>
+Date:   Fri Mar 12 12:23:10 2021 +0100
+
+    OP-7199 TAS: Delete intermediate files from manifests dir (#925)

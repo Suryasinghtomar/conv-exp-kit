@@ -1,0 +1,23 @@
+all:
+   vars:
+     cluster_name: 5g_central_office
+     flavor: minimal
+     single_node_deployment: true   
+     limit:  
+ controller_group:
+   hosts:
+     controller:
+       ansible_host: 192.168.47.128
+       ansible_user: surya
+ edgenode_group:
+   hosts:
+     node01:
+       ansible_host: 192.168.47.128
+       ansible_user: surya
+ edgenode_vca_group:
+   hosts:
+ ptp_master:
+   hosts:
+ ptp_slave_group:
+   hosts:
+

@@ -1,0 +1,26 @@
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   inventory.yml
+	modified:   inventory/default/group_vars/all/10-default.yml
+	modified:   roles/infrastructure/os_setup/tasks/install_base_os_packages.yml
+	modified:   roles/kubernetes/cni/kubeovn/controlplane/templates/crd_local.yml.j2
+	modified:   roles/kubernetes/common/defaults/main.yml
+	modified:   scripts/ansible-precheck.sh
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	date.log
+	git_diff.log
+	git_log_-n100.log
+	git_status.log
+	inventory.yml.bak
+	inventory/default/inventory.ini
+	inventory/default/inventory.yml
+
+no changes added to commit (use "git add" and/or "git commit -a")

@@ -10,8 +10,8 @@ metadata:
 spec:
   protocol: IPv4
   default: false
-  cidrBlock: "192.168.{{ loop.index0 + 1 }}.0/24"
-  gateway: "192.168.{{ loop.index0 + 1 }}.1"
+  cidrBlock: "192.167.{{ loop.index0 + 1 }}.0/24"
+  gateway: "192.167.{{ loop.index0 + 1 }}.1"
   excludeIps:
   - "192.168.{{ loop.index0 + 1 }}.1"
 {% endfor %}
